@@ -1,0 +1,1150 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    perspective: 1500px;
+}
+.head{
+    width: 99vw;
+    height: 25vh;
+    background-color: rgb(245, 245, 245);
+}
+.head-1 {
+    height: 26%;
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+    font: normal 700 19px 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+    overflow: auto;
+    border-bottom: 1px solid  rgb(255, 218, 167) ;
+}
+.firstnav li a{
+    text-decoration: none;
+    color: aliceblue;
+}
+.firstnav{
+    padding: 5px 180px;
+}
+.firstnav li:not( .icons-1) {
+    float: left;
+    text-transform: capitalize;
+    margin: 2.5px 20px;
+    list-style-type: none;
+    width: 100px;
+    height: 25px;
+    text-align: center;
+    position: relative;
+}
+.last-first-li{
+    left: 320px;
+}
+.icons-1 {
+    font-size: 25px;
+    width: 50px;
+    height: 28px;
+    text-align: center;
+    float: right;
+    text-transform: capitalize;
+    margin: 0px 3px;
+    list-style-type: none;
+    position: relative;
+}
+.icons-1:hover  i{
+    color: rgb(196, 136, 58);
+    transform: rotateY( 180deg );
+    transition: 0.5s;
+}
+.firstnav li::after{
+    position: absolute;
+    content: "";
+    left: 0;
+    bottom: -3.5px;
+    width: 0%;
+    height: 0%;
+    transition: 0.5s;
+    border-left:1px solid  rgb(255, 183, 76);
+    opacity: 1;
+}
+.firstnav li:hover::after{
+    height: 100%;
+    width: 0%;
+    opacity: 1;
+    transition: 0.5s;
+}
+.firstnav li::before{
+    position: absolute;
+    content: "";
+    right: 0;
+    top: 3.5px;
+    width: 0%;
+    height: 0%;
+    transition: 0.5s;
+    border-right:1px solid   rgb(255, 183, 76);
+    opacity: 1;
+}
+.firstnav li:hover::before{
+    height: 100%;
+    width: 0%;
+    opacity: 1;
+    transition: 0.5s;
+}
+.firstnav li {
+    position: relative;
+}
+.head-2{
+    height: 53%;
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+}
+.second-nav {
+    display : inline ;
+}
+.second-nav a{
+    text-decoration: none;
+    color: antiquewhite;
+}
+.last-li {
+    display : inline;
+    margin: 0px 20px;
+    font: normal 700 30px 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: capitalize;
+    position: relative;
+    bottom: 35px;
+    padding: 5px;
+}
+.second-nav li:not(.last-li) {
+    display : inline;
+    position: relative;
+    bottom: 35px;
+    padding: 5px;
+    font-size: 20px;
+}
+.last-li::after{
+    position: absolute;
+    content: "";
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0%;
+    transition: 0.5s;
+    border-left:2px solid  rgb(255, 183, 76);
+    border-right:2px solid   rgb(255, 183, 76);
+    opacity: 1;
+}
+.last-li:hover::after{
+    height: 100%;
+    width: 100%;
+    opacity: 1;
+    transition: 0.5s;
+}
+.last-li::before{
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    transition: 0.5s;
+    border-top:2px solid  rgb(243, 243, 243);
+    border-bottom:2px solid  rgb(216, 216, 216);
+
+}
+.last-li:hover::before{
+    height: 100%;
+    width: 100%;
+    opacity: 1;
+    transition: 0.5s;
+}
+.last-li-6{
+    margin-right: 125px;
+}
+.second-nav a:hover{
+    color: rgb(255, 183, 76) ; 
+}
+.plus{
+    position: absolute;
+    top: -9px;
+    left: 8px;
+    transition: 0.5s;
+    color: rgb(255, 209, 140)  ;
+}
+.l-li:hover  .plus{
+    top: -16px;
+    left: 8px;
+    color: rgb(255, 153, 0)  ;
+}
+.head-3{
+    text-align: center;
+    text-transform: capitalize;
+    font: normal 500 23px 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 5px;
+}
+.second-span{
+    padding: 4px;
+    color: rgb(149, 84, 0);
+    position: relative;
+    transition: .5s;
+}
+.second-span::after{
+    position: absolute;
+    content: "";
+    bottom: 0;
+    left: 5px;
+    background-color: rgb(149, 84, 0) ;
+    width: 91%;
+    height: 2px;
+}
+.second-span:hover {
+    letter-spacing: 2px;
+    transition: .5s;
+}
+.f-drop-down{
+    border-radius: 25px;
+    border:1px solid gray ;
+    overflow: auto;
+    padding: 20px 15px;
+    display: inline-block;
+    background-color: rgb(75, 75, 75);
+    color: rgb(190, 190, 190);
+    box-shadow: 0px 0px 5px 1px rgb(255, 225, 0);
+    position: absolute;
+    z-index: 5;
+    top: 55px;
+    left: -200px;
+    transform: scale(0 , 0);
+    transition: 0.6s;
+    height: 204px;
+    width: 513px;
+}
+.last-li-6:hover  .f-drop-down{ 
+    transform: scale(1 , 1 );
+}
+.last-li-6{
+    position: relative;
+    cursor: pointer;
+}
+.f-drop-down  div{
+    float: left;
+    font: normal 500 23px 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: capitalize;
+    line-height: 35px;
+}
+.middle-div{
+    margin: 0  20px;
+}
+.heading{
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    position: relative;
+    padding: 5px;
+    color: rgb(255, 211, 154);
+}
+.heading::after{
+    position: absolute;
+    content: "";
+    bottom: 0;
+    left: 0px;
+    width: 100%;
+    border-bottom: 2px dotted  rgb(255, 192, 110) ;
+}
+.f-drop-down div p:not(.heading):hover {
+    transform: scale(1.1,1.1);
+    color:  rgb(255, 211, 154);
+    transition: 0.6s;
+}
+.head-3 a{
+    text-decoration: none;
+}
+.section-1{
+    height: 75vh;
+    width: 99vw;
+    background: url(../images/sony_318-668770.jpg) no-repeat center ;
+    background-size: cover;
+    color: azure;
+    text-transform: capitalize;
+    line-height: 80px;
+    padding-top:50px ;
+}
+.content-1{
+    text-align: center;
+    margin-left: 540px;
+}
+.s1-p1{
+    font: normal 700 50px   "Caveat", cursive;
+    color: rgb(255, 237, 213);
+}
+.s2-p2{
+    font: normal 10 50px   "Rubik 80s Fade", system-ui;
+    margin-bottom: 30px;
+    color: rgb(255, 255, 255);
+}
+.s3-p3{
+    font: normal 700 40px   "Caveat", cursive;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+.section-1 a {
+    width: 400px;
+    background-color: antiquewhite;
+    height: 100px;
+    text-decoration: none;
+    margin: auto;
+    display: block;
+    font: normal 700 40px   "Caveat", cursive;
+    border: 0;
+    padding: 20px;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    color: azure;
+    background-color: rgb(73, 73, 73,0.5);
+    border:0.5px solid rgb(226, 226, 226) ;
+    transition: .5s;
+}
+
+.section-1 a:hover{
+    border: 1px solid rgb(255, 255, 255);
+    background-color: rgb(125, 125, 125);
+    color: black;
+    transition: 0.5s;
+}
+.section-2{
+    height: 70vh;
+    width: 99vw;
+    padding: 80px 30px;
+}
+.parent-2{
+    display: flex;
+    justify-content:space-around ;
+    width: 100%;
+    margin: auto;
+}
+.lastli{
+    margin-right: 90px;
+}
+.down {
+    font-size: 20px;
+}
+.product-card{
+    position: relative;
+    width: 350px;
+    overflow: hidden;
+}
+.gradiant1{
+    position: absolute;
+    top: 212px;
+    background: -webkit-linear-gradient(bottom ,  rgba(255, 255, 255, 0.8) , rgba(255, 255, 255, 0.4),rgba(255, 255, 255, 0));
+    width: 100%;
+    height: 155px;
+}
+.product-card:hover .model-image{
+    transform: scale(1.1);
+}
+.model-image{
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: 1s;
+}
+.product-card:hover .content-overlay{
+    top: 230px;
+    transition:1s;
+}
+.content-overlay{
+    position: absolute;
+    top: 300px;
+    width: 100%;
+    color: aliceblue;
+    text-align: center;
+    transition: all 1s;
+    z-index: 200;
+}
+.content-overlay h2 {
+    margin-top:-35px ;
+    text-transform: capitalize;
+    font: normal 700 45px "Caveat", cursive ;
+}
+.shopbutton{
+    display: inline-block;
+    color: aliceblue;
+    text-decoration: none;
+    padding: 10px 20px ;
+    font: normal 700 30px "Caveat", cursive ;
+    margin-top: 30px;
+}
+.shopbutton{
+    padding: 4px;
+    color: rgb(149, 84, 0);
+    position: relative;
+    transition: 1s;
+}
+.shopbutton::after{
+    position: absolute;
+    content: "";
+    bottom: 0;
+    left: 5px;
+    background-color: rgb(149, 84, 0) ;
+    width: 91%;
+    height: 2px;
+}
+.shopbutton:hover {
+    letter-spacing: 2px;
+    transition: 1s;
+}
+.section-3{
+    height: 91vh;
+    width: 99vw;
+    padding-top: 20px;
+}
+.g-parent{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: auto;
+    position: relative;
+}
+.g-parent-content{
+    width: 86.5%;
+    margin: auto;
+    border-bottom: 2px  solid rgb(156, 116, 41) ;
+}
+.g-parent-content h2{
+    font: normal  bolder 50px "Caveat", cursive ;
+    text-transform:capitalize ;
+    display: inline;
+    margin:0px  720px 50px 0px;
+    color: rgb(122, 69, 0);
+}
+.g-parent-content a{
+    text-decoration: none;
+    margin-left: 10px;
+    padding: 5px;
+}
+.jbl{
+    color: white;
+    background-color: rgba(255, 102, 0,0.3);
+    font: normal  600 20px  Verdana, Geneva, Tahoma, sans-serif ;
+}
+.sony{
+    font: normal  600 20px  'Times New Roman', Times, serif  ;
+    border-bottom: 3px solid black;
+    text-transform: uppercase;
+    color: rgb(72, 72, 72);
+    letter-spacing: 1.2px;
+}
+.apple{
+    color: black;
+    font: normal  600 20px  Arial, Helvetica, sans-serif  ;
+    text-transform: capitalize;
+}
+.bose{
+    color: black;
+    font: normal  600 20px  Arial, Helvetica, sans-serif  ;
+    text-transform: uppercase;
+}
+.parent{
+    height: 430px;
+    width: 320px;
+    background: rgb(202, 202, 202);
+    margin:30px auto;
+    position: relative;
+    perspective: 500px;
+}
+.section-3 hr{
+    margin-top: 10px;
+    background-color: rgb(200, 113, 0);
+    height: 3px;
+}
+.img-2{
+    height: 345px;
+    width: 320px;
+    position: absolute;
+    top: 0;
+    transition: 0.5s;
+    transform: rotateY(90deg);
+    z-index: 50;
+}
+.img-1{
+    height: 345px;
+    width: 320px;
+}
+.img-13{
+    background:rgb(202, 202, 202) url(../images/106682_original_local_1200x1050_v3_converted.webp) center;
+    background-size: cover;
+}
+.img-23{
+    
+    background:rgb(195, 195, 195) url(../images/1converted.webp) center;
+    background-size: cover;
+}
+.img-33{
+    background:rgb(202, 202, 202) url(../images/10.webp)  center;
+    background-size: cover;
+}
+.img-43{
+    background:rgb(195, 195, 195) url(../images/converted.webp) center;
+    background-size: cover;
+}
+.img-53{
+    background:rgb(202, 202, 202) url(../images/115577_original_local_1200x1050_v3_converted.webp) center;
+    background-size: cover;
+}
+.img-63{
+    background:rgb(195, 195, 195) url(../images/121139_original_local_1200x1050_v3_converted.webp  ) center;
+    background-size: cover;
+}
+.img-73{
+    background:rgb(202, 202, 202) url(../images/m.webp) center;
+    background-size: cover;
+}
+.img-83{
+    background:rgb(195, 195, 195) url(../images/n.webp) center;
+    background-size: cover;
+}
+.parent:hover .img-2   {
+    transform: rotateY(-.00000000000009deg);
+    transition: 0.5s;
+}
+.icns{
+    height: 50px;
+    width: 150px;
+    position: absolute;
+    left: 85px;
+    top: 295px;
+    transition: 1s;
+    background: rgb(207, 207, 207);
+    z-index: 150;
+    opacity: 0;
+}
+.icns a i {
+    height:50px ;
+    width: 33.3%;
+    font-size: 30px;
+    text-align: center;
+    padding-top: 10px;
+    transition: 2s;
+    color: rgb(122, 69, 0);
+}
+.parent:hover .icns{
+    top: 275px;
+    opacity: 1;
+    transition: 1s;
+}
+.content-3 h2{
+    font: normal  600 30px "Caveat", cursive ;
+    text-transform:capitalize ;
+}
+.parent:hover .content-3 a{
+    color: rgb(122, 69, 0);
+}
+.star{
+    margin: 0px -4px;
+}
+.icns a i:hover{
+    background: rgb(18, 18, 18);
+    color: rgb(207, 207, 207) ;
+    transition: 1s;
+}
+.content-3{
+    position: absolute;
+    bottom: 10px;
+    text-align: center;
+    left: 55px;
+}
+.content-3 a{
+    text-decoration: none;
+    color: black;
+}
+.content-3 span{
+    font: normal 500 22px  Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.left-chev ,.right-chev{
+    position: absolute;
+    color: rgb(122, 69, 0);
+}
+.left-chev{
+    top: 220px;
+    left: -50px;
+    font-size: 30px;
+}
+.right-chev{
+    top: 220px;
+    right: -50px;
+    font-size: 30px;
+}
+.content-3{
+    line-height: 30px;
+}
+.section-4{
+    width: 99vw;
+    height: 75vh;
+    background: url(../images/sec15353.png) no-repeat bottom left;
+    background-size: cover;
+    position: relative;
+    box-shadow: 0 -1px 12px 0px rgba(0, 0, 0)  ,   0  0px 12px 0px rgb(0, 0, 0);
+}
+.content4{
+    margin: auto;
+    text-align: center;
+    padding-top: 40px;
+    width: 80%;
+}
+.content4 h2{
+    font: normal  bolder 60px "Caveat", cursive ;
+    color: rgb(255, 223, 133);
+    margin-bottom: 30px;
+}
+.content4 p{
+    letter-spacing: 2px;
+    font: normal 700 50px  Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(255, 255, 255);
+    margin-bottom: 80px;
+}
+.circle-content5{
+    padding: 50px;
+    background:url(../images/halloween-logo-design_1132538-5805.avif) center;
+    background-size: cover;
+    border-radius: 50%;
+    margin-right: auto;
+    margin-top: 2500px;
+    display: inline;
+}
+hr{
+    background-color: rgb(200, 113, 0);
+    height: 3px;
+}
+.content5{
+    width: 20%;
+    margin: auto;
+    line-height: 30px;
+}
+.circle-content5 + span {
+    font: normal  bolder 30px "Caveat", cursive ;
+    color: rgb(255, 242, 207);
+}
+.with{
+    font: normal  bolder 35px "Caveat", cursive ;
+    color: rgb(255, 233, 167);
+    margin-left:135px ;
+}
+.left2-chev{
+    position: absolute;
+    top: 250px;
+    left: 50px;
+    color:  rgb(255, 233, 167);
+    font-size: 30px;
+}
+.right2-chev{
+    position: absolute;
+    top: 250px;
+    right: 50px;
+    color: rgb(255, 233, 167);
+    font-size: 30px;
+}
+.section-4 a i , .left-chev,.right-chev{
+    opacity: 0.6;
+    transition: 1s;
+}
+.section-4 a i:hover{
+    opacity: 1;
+}
+.left-chev:hover ,.right-chev:hover{
+    opacity: 1;
+    transition: 1s;
+}
+.heading-5{
+    font: normal  bolder 55px "Caveat", cursive ;
+    color: rgb(122, 69, 0);
+    text-align: center;
+    margin-bottom: 50px;
+}
+.section-5{
+    width: 99vw;
+    height: 100vh;
+    padding-top: 30px;
+    position: relative;
+}
+.parent5{
+    display: flex;
+    width: 85%;
+    margin: auto;
+    justify-content: space-between;
+}
+.sibling5{
+    width: 300px;
+    background-color:  rgb(202, 202, 202);
+    position: relative;
+}
+.img5{
+    width: 100%;
+    height: 350px;
+    position: relative;
+}
+.img51{
+    background: url(../images/sisi.jpg) ;
+    background-size:cover ; 
+}
+.img51::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0%;
+    background: url(../images/petit-format-@wocintechchat-2.jpg) center;
+    background-size: cover;
+    opacity: 0;
+    margin: auto;
+    top: 0;
+    transition: 2s;
+}
+.sibling5:hover  .img51::after{
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+    transition: 2s;
+}
+.img52{
+    background: url(../images/e4c778ec903e9a4c8fa5501da6ada42d.jpg) ;
+    background-size:cover ; 
+}
+.img52::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0%;
+    background: url(../images/happy-young-man-headphones-holding-digital-tablet-while-standing-office_425904-41317.avif) center;
+    opacity: 0;
+    margin: auto;
+    top: 0;
+    transition: 2s;
+}
+.sibling5:hover .img52::after{
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+    transition: 2s;
+}
+.img53{
+    background: url(../images/jazzy-interiors-youthful-energy-grey-background-with-two-speaker-speakers_899449-118889.avif) center;
+    background-size:cover ; 
+}
+.img53::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0%;
+    background: url(../images/00443-Full_body_portrait_of_two_White_men_best_friends_one_as_a_DJ_the_other_as_a_sound_engineer_with_turntables_and_mixing_equipm.jpg) top;
+    background-size: cover;
+    opacity: 0;
+    margin: auto;
+    top: 0;
+    transition: 2s;
+}
+.sibling5:hover .img53::after{
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+    transition: 2s;
+}
+.img54{
+    background: url(../images/fd3967237e39b998afbe52493dead1f6.jpg)  ;
+    background-size:cover ;  
+}
+.img54::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0%;
+    background: url(../images/istockphoto-1178127020-612x612.jpg) center;
+    opacity: 0;
+    margin: auto;
+    top: 0;
+    transition: 2s;
+}
+.sibling5:hover .img54::after{
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+    transition: 2s;
+}
+.content6{
+    padding-top: 20px;
+    width: 99%;
+    height: 130px;
+    margin: auto;
+    text-align: center;
+}
+.content6 a h2{
+    font:  normal 700 40px "Caveat", cursive;  
+}
+.deleted{
+    font: normal 500 27px  Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: 12px;
+    margin-top: -10px;
+    color: rgb(152, 99, 0);
+}
+.sibling5:hover .icns{
+    top: 275px;
+    opacity: 1;
+    transition: 1s;
+}
+.pricenow{
+    font:  normal 700 30px "Caveat", cursive;
+    margin-right: 10px;
+}
+.section-5>a{
+    position: absolute;
+    color: rgb(122, 69, 0);
+}
+.left-chev3{
+    top: 370px;
+    left: 50px;
+    font-size: 30px;
+}
+.right-chev3{
+    top: 370px;
+    left: 1450px;
+    font-size: 30px;
+}
+.section-5>a , .left-chev3,.right-chev3{
+    opacity: 0.6;
+    transition: 1s;
+}
+.section-5>a:hover{
+    opacity: 1;
+}
+.left-chev3:hover ,.right-chev3:hover{
+    opacity: 1;
+    transition: 1s;
+}
+.content6>a{
+    text-decoration: none;
+    color: rgb(129, 104, 72);
+    text-transform: capitalize;
+}
+.sibling5:hover .content6>a {
+    color: rgb(129, 73, 0);
+}
+.section-6{ 
+    width: 99vw;
+    height: 41vh;
+    
+}
+.parent-6{
+    width: 80%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+}
+.sibling-6{
+    width: 20%;
+    margin-top: 20px;
+    text-align: center;
+}
+.sibling-6 h2{
+    margin-bottom: 8px;
+    font:  normal 700 35px "Caveat", cursive;
+    text-transform: capitalize;
+}
+.sibling-6 p{
+    font: normal  800 25px "Caveat", cursive ;
+    color: rgb(69, 39, 0);
+    text-transform: capitalize;
+}
+.button-6{
+    margin:0px auto 15px auto;
+    width: 90px;
+    height: 90px;
+    overflow: hidden;
+    position: relative;
+    z-index: 5;
+}
+.button-6 i{
+    position: absolute;
+    color: rgb(214, 214, 214);
+}
+.button-6 i:first-child{
+    color: rgb(152, 152, 152);
+}
+.star1{
+    top: 100px;
+    transition: 0.25s;
+    color: rgb(0, 0, 0);
+    font-size:60px ;
+    left: 17px;
+}
+.star2{
+    top: 20px;
+    transition: 0.25s;
+    color: aliceblue;
+    font-size:60px ;
+    left: 17px;
+}
+.star4{
+    left: 5px;
+}
+.star3{
+    left: 12px;
+}
+.sibling-6:hover .star2{
+    top: -80px;
+    transition: 0.25s;
+}
+.sibling-6:hover .star1{
+    top: 20px;
+    transition: 0.25s;
+}
+.section-7{
+    width: 100%;
+    height: 100vh;
+    padding-top: 20px;
+    background:url(../images/R014.jpg)  bottom;
+    background-size:cover ;
+    box-shadow: 1px -1px 12px 0px rgba(0, 0, 0)  ,   1px  0px 12px 0px rgb(0, 0, 0);
+}
+.section-7>h2{
+    font: normal  bolder 60px "Caveat", cursive ;
+    color: rgb(255, 221, 176);
+    text-align: center;
+    text-transform: capitalize;
+}
+.sibling7 >h2 a{
+    text-decoration: none;
+}
+.parent7{
+    width:90%;
+    height: 85%;
+    margin:35px  auto  0px auto;
+    display: flex;
+    justify-content: space-between;
+}
+.sibling7{
+    width:30% ;
+    height: 100%;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.img7-1,.img7-2,.img7-3{
+    width: 100%;
+    height: 60%;
+    transition: 0.25s;
+}
+.img7-1{
+    background: url(../images/y.jpg) center bottom;
+    background-size: cover;
+}
+.img7-2{
+    background: url(../images/R753.jpg) center bottom;
+    background-size: cover;
+}
+.img7-3{
+    background: url(../images/yy.jpg) center bottom;
+    background-size: cover;
+}
+.img7:hover{
+    transform: scale(105% , 105%);
+    transition: 0.25s;
+}
+.section-7 h2 ,.section-7 p ,.section-7 span a{
+    color: rgb(255, 237, 213);
+    text-transform: capitalize;
+}
+.section-7 p{
+    margin: 10px 0px;
+    font: normal 500 20px Arial, Helvetica, sans-serif;
+}
+.sibling7 a{
+    font: normal  bolder 30px "Caveat", cursive ;
+    color: bisque;
+    padding-bottom: 5px;
+    border-bottom: 3px;
+}
+.more{
+    text-decoration: none;
+    transition: 0.5s;
+}
+.more1{
+    border-bottom: 3px  solid   rgb(255, 213, 163);
+    padding-bottom: 6px;
+    font-size: 25px;
+}
+.sibling7:hover  h2 a{
+    color: rgb(255, 199, 125);
+}
+.more:hover {
+    font-size: 35px;
+    transition: 0.5s;    
+}
+.section-8{
+    width: 99vw;
+    height: 75vh;
+    background: black;
+}
+.end1{
+    width: 90%;
+    height: 170px;
+    background: rgb(0, 0, 0);
+    margin: auto;
+    display: flex;
+    border-bottom: 1.5px solid  rgb(255, 218, 167)
+}
+.sub1 {
+    padding-right: 40px;
+    padding-left: 40px;
+}
+.end1  div{
+    width: 33.333%;
+}
+.sub1 h2{
+    margin: 10px 0px 5px 0px;
+    font: normal  bolder 40px "Caveat", cursive ;
+    color: aliceblue;
+}
+.sub1 p{
+    font: normal  bolder 35px "Caveat", cursive ;
+    color: aliceblue;
+}
+.sub2  input{
+    width: 98%;
+    height: 50px;
+    margin-top: 34px;
+    font-size:30px ;
+    border: 1px solid black;
+    padding: 10px;
+}
+input:focus{
+    outline: 0;
+}
+.sub3  button{
+    width: 150px;
+    height: 50px;
+    margin-top: 34px;
+    margin-right: 120px;
+    font-size:30px ;
+    border: 0;
+    transition: 0.5s;
+    background-color: antiquewhite;
+}
+.sub3  button a {
+    text-transform: capitalize;
+    font: normal bold 40px "Caveat", cursive ;
+    color: black;
+    text-decoration: none;
+}
+.sub3  button:hover{
+    transform: scale(109% ,109%);
+    transition: 0.5s;
+}
+.sub3 a i{
+    margin-left: 12px;
+    font-size:30px ;
+    transition: 0.25s;
+}
+.sub3 a i:hover{
+    transform: scale(130% ,130%);
+    color: rgb(193, 163, 126);
+    transition: 0.25s;
+}
+.sub3 a{
+    color: antiquewhite;
+}
+.sub2 ,.sub3{
+    padding-top: 20px;
+}
+.end2{
+    width: 90%;
+    display: flex;
+    height: 260px;
+    margin: auto;
+    justify-content: space-between;
+    border-bottom: 1.5px solid  rgb(255, 218, 167) ;
+}
+.end2 div{
+    width: 14%;
+    height: 100%; 
+}
+.endimg{
+    position: relative;
+}
+.end2 div:not(.endimg){
+    padding: 20px 10px;
+    line-height: 40px;
+}
+.end2 img{
+    margin-top: 80px;
+}
+.end2 div span{
+    color: aliceblue;
+    font-size: 30px; 
+    text-transform: capitalize;
+    font-size: 60px;
+    position: absolute;
+    top: 100px;
+    left: 115px;
+}
+.end3 span{
+    color: aliceblue;
+    text-transform: capitalize;
+}
+.end3 i{
+    margin-left: -1000px
+}
+.end2 h2{
+    text-transform: capitalize;
+    color: rgb(255, 226, 162);
+    font: normal bold 30px "Caveat", cursive ;
+    margin-bottom: 20px;
+}
+.end2 a{
+    text-decoration: none;
+    text-transform: capitalize;
+    color: aliceblue;
+    font-size: 22px;
+    transition: 0.5s;
+}
+.end2 p:hover a{
+    margin-left: -5px;
+    text-decoration: underline;
+    transition: 0.5s;
+    letter-spacing: 1px;
+}
+.end3 i{
+    animation: e 1s  infinite ;
+    transform: translateZ(2px);
+    color: rgb(0, 0, 0);
+    margin-left: 0.1px;
+    font-size: 27px;
+}
+@keyframes e {
+    0%{
+        transform: translateZ(2px);
+        color: rgb(0, 0, 0);
+    }
+    50%{
+        transform: translateZ(6px);
+        color:  rgb(255, 218, 167) ;
+    }
+    100%{
+        transform: translateZ(2px);
+        color: black;
+    }
+}
+.end3{
+    perspective: 800px;
+    padding:20px  ;
+     text-align: center;
+}
+.end3 span{
+    font-size: 25px;
+   
+}
+span .endspan{
+    color: rgb(255, 242, 216);
+    transition: 0.25s;
+}
+.endspan:hover{
+    text-decoration: underline;
+    letter-spacing: 1px;
+    transition: 0.25s;
+}
